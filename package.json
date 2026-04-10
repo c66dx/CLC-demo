@@ -1,0 +1,40 @@
+{
+  "name": "clc-demo",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Demo Clinica Las Condes - Copiloto Clinico",
+  "author": "CLC Demo",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:web": "node server.js",
+    "icon": "node scripts/generar-icono.js",
+    "build": "npm run icon && electron-builder --win --x64"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "electron": "^33.0.2",
+    "electron-builder": "^24.13.3",
+    "png-to-ico": "^2.1.0"
+  },
+  "build": {
+    "appId": "clc.demo",
+    "productName": "CLC Demo",
+    "directories": {
+      "output": "dist"
+    },
+    "asar": true,
+    "icon": "build/icon.ico",
+    "extraResources": [
+      ".env",
+      "build/icon.ico"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

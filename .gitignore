@@ -1,0 +1,9 @@
+﻿node_modules/
+dist/
+dist-portable/
+build/
+_paquete_codigo_*/
+CLC-Demo-Portable.zip
+CLC-Demo-Codigo.zip
+*.log
+.DS_Store

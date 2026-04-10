@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinica Las Condes | Copiloto Clinico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <section id="landing" class="screen screen-active">
+      <header class="topbar">
+        <div class="brand">
+          <img class="logo" src="assets/logo-clc.png" alt="Clinica Las Condes" />
+          <span class="brand-divider" aria-hidden="true"></span>
+          <img class="logo itisb" src="assets/logo-itisb.png" alt="ITISB" />
+        </div>
+        <div class="topbar-meta">
+          <span class="meta-title">Copiloto Clinico CLC</span>
+          <span class="meta-sub">Demo interna</span>
+        </div>
+      </header>
+      <div class="nav-strip">
+        <span>Presentacion de Copiloto Clinico</span>
+        <span class="nav-chip">Javiera IA</span>
+      </div>
+      <div class="screen-content">
+        <div class="card card-light">
+          <span class="eyebrow">Clinica Las Condes</span>
+          <h1>Copiloto Clinico CLC</h1>
+          <p class="subtitle">Javiera te ayuda a estructurar y priorizar el caso clinico.</p>
+          <ul class="value-list">
+            <li>Escucha relato libre y ordena sintomas</li>
+            <li>Propone hipotesis y criterios clinicos</li>
+            <li>Resume y prioriza en segundos</li>
+          </ul>
+          <div class="cta-row">
+            <button id="startBtn" class="btn primary">Iniciar ahora</button>
+          </div>
+          <p class="note">Se solicitara microfono. Funciona en https o localhost.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="session" class="screen">
+      <header class="topbar">
+        <div class="brand small">
+          <img class="logo" src="assets/logo-clc.png" alt="Clinica Las Condes" />
+          <span class="brand-divider" aria-hidden="true"></span>
+          <img class="logo itisb" src="assets/logo-itisb.png" alt="ITISB" />
+        </div>
+        <div class="topbar-meta">
+          <span class="meta-title">Copiloto Clinico CLC</span>
+          <span class="meta-sub">Sesion en vivo</span>
+        </div>
+      </header>
+      <div class="nav-strip nav-strip-session">
+        <div class="nav-left">
+          <span class="nav-title">Javiera | Copiloto Clinico</span>
+          <span class="nav-chip">Modo demo</span>
+        </div>
+        <div class="nav-actions">
+          <button id="openEmbedBtn" class="btn ghost">Abrir embed</button>
+          <button id="exitBtn" class="btn ghost">Salir</button>
+          <div id="statusPill" class="status-pill">Conectando...</div>
+        </div>
+      </div>
+
+      <div class="screen-content wide">
+        <div class="avatar-shell card-light">
+          <div id="avatarWrap" class="avatar-wrap" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
